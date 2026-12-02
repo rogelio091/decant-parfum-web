@@ -1661,8 +1661,8 @@ export const items_catalogue_general: Item[] = [
       base: 'ambroxan, Iso E Super, Sylkolide, cedro de Virginia, Árbol de Belambra'
     },
     options: [
-      { name: SizeOptions.ML5, price: 80.0, status: ItemStatus.Available },
-      { name: SizeOptions.ML10, price: 160.0, status: ItemStatus.Available }
+      { name: SizeOptions.ML5, price: 80.0, status: ItemStatus.SoldOut },
+      { name: SizeOptions.ML10, price: 160.0, status: ItemStatus.SoldOut }
     ],
     gender: Gender.Feminine,
     status: undefined,
@@ -1757,8 +1757,8 @@ export const items_catalogue_general: Item[] = [
       base: 'vainilla de Madagascar, almizcle, cedro, ámbar gris'
     },
     options: [
-      { name: SizeOptions.ML5, price: 95.0, status: ItemStatus.Available },
-      { name: SizeOptions.ML10, price: 190.0, status: ItemStatus.Available }
+      { name: SizeOptions.ML5, price: 95.0, status: ItemStatus.SoldOut },
+      { name: SizeOptions.ML10, price: 190.0, status: ItemStatus.SoldOut }
     ],
     gender: Gender.Feminine,
     status: undefined,
