@@ -4120,6 +4120,25 @@ export const items_catalogue_general: Item[] = [
     gender: Gender.Masculine,
     status: undefined,
     id: 218
+  },
+  {
+    house: 'Giorgio Armani',
+    name: 'Acqua di Gio EDT',
+    description:
+      'El clásico atemporal de 1996 creado por Alberto Morillas. Una fragancia masculina aromática acuática que captura la frescura del mar Mediterráneo: se abre con una explosión cítrica vibrante de lima, limón, bergamota y mandarina, evoluciona hacia un corazón marino y floral con romero y calone, y descansa sobre una base limpia y amaderada de almizcle blanco, cedro, musgo de roble y pachulí. Versátil, fresca e ideal para el día a día y climas cálidos.',
+    image: 'acqua_di_gio_edt.jpg',
+    notes: {
+      top: 'lima, limón, bergamota, jazmín, naranja, mandarina, neroli',
+      middle: 'notas marinas, calone, romero, durazno, fresia, jacinto, violeta, cilantro, rosa',
+      base: 'almizcle blanco, cedro, musgo de roble, pachulí, ámbar'
+    },
+    options: [
+      { name: SizeOptions.ML5, price: 70.0, status: ItemStatus.Available },
+      { name: SizeOptions.ML10, price: 140.0, status: ItemStatus.Available }
+    ],
+    gender: Gender.Masculine,
+    status: undefined,
+    id: 219
   }
 ];
 
