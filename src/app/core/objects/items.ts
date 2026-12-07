@@ -4082,6 +4082,25 @@ export const items_catalogue_general: Item[] = [
     gender: Gender.Masculine,
     status: undefined,
     id: 216
+  },
+  {
+    house: 'Rasasi',
+    name: 'Hawas Private Luceo',
+    description:
+      'Un lanzamiento de 2026 dentro de la línea Hawas Private, junto a Private Dulce y Private Terra. Pertenece a la familia fresca cítrica: se abre con bergamota, jengibre y limón, evoluciona hacia un corazón de cardamomo, magnolia y nuez moscada, y descansa sobre una base de ámbar, cedro, pachulí y vetiver. Una fragancia unisex, luminosa y limpia, con longevidad por encima del promedio.',
+    image: 'hawas_private_luceo.jpg',
+    notes: {
+      top: 'bergamota, jengibre, limón',
+      middle: 'cardamomo, magnolia, nuez moscada',
+      base: 'ámbar, cedro, pachulí, vetiver'
+    },
+    options: [
+      { name: SizeOptions.ML5, price: 80.0, status: ItemStatus.Available },
+      { name: SizeOptions.ML10, price: 160.0, status: ItemStatus.Available }
+    ],
+    gender: Gender.Unisex,
+    status: undefined,
+    id: 217
   }
 ];
 
