@@ -3164,8 +3164,8 @@ export const items_catalogue_general: Item[] = [
       base: 'notas minerales, cedro, pachulí, almizcle'
     },
     options: [
-      { name: SizeOptions.ML5, price: 75.0, status: ItemStatus.Available },
-      { name: SizeOptions.ML10, price: 150.0, status: ItemStatus.Available }
+      { name: SizeOptions.ML5, price: 75.0, status: ItemStatus.SoldOut },
+      { name: SizeOptions.ML10, price: 150.0, status: ItemStatus.SoldOut }
     ],
     gender: Gender.Masculine,
     status: undefined,
