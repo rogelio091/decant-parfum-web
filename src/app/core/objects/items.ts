@@ -4101,6 +4101,25 @@ export const items_catalogue_general: Item[] = [
     gender: Gender.Unisex,
     status: undefined,
     id: 217
+  },
+  {
+    house: 'Rasasi',
+    name: 'Hawas Thunder',
+    description:
+      'Un lanzamiento de 2026 de la línea Hawas con un perfil amaderado, especiado y fresco. Se abre con una explosión vibrante de manzana crujiente, bergamota chispeante y mandarina jugosa, realzada por un toque picante de jengibre y cedro. Su corazón combina flor de azahar, peonía, mate aromático y pachulí terroso, asentándose sobre una base cálida y duradera de ámbar gris, almizcle, haba tonka y vainilla.',
+    image: 'hawas_thunder.jpg',
+    notes: {
+      top: 'manzana, bergamota, jengibre, mandarina, madera de cedro',
+      middle: 'flor de azahar del naranjo, peonía, mate, pachulí',
+      base: 'almizcle, haba tonka, vainilla, ámbar gris, madera de cedro'
+    },
+    options: [
+      { name: SizeOptions.ML5, price: 75.0, status: ItemStatus.Available },
+      { name: SizeOptions.ML10, price: 150.0, status: ItemStatus.Available }
+    ],
+    gender: Gender.Masculine,
+    status: undefined,
+    id: 218
   }
 ];
 
